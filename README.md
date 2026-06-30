@@ -7,7 +7,7 @@ This project focuses on predicting NeuroWell employee burnout rates using histor
 
 ## Quick Links
 - **Live Streamlit Dashboard:** [Click here to test the live app](https://predicting-burnout.streamlit.app/)
-- **GitHub Repository:** [View Source Code](https://github.com/DominionAkinrotimi/Predicting_Burnout_Repackaged)
+- **GitHub Repository:** [View Source Code](https://github.com/DominionAkinrotimi/Predicting_Burnout)
 
 ## Structure
 - `Predicting_Burnout_with_Machine_Learning.ipynb`: The core analysis, data exploration, and model training workflow.
@@ -19,8 +19,8 @@ If you wish to run the app locally on your machine, follow these instructions:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/DominionAkinrotimi/Predicting_Burnout_Repackaged.git
-   cd Predicting_Burnout_Repackaged
+   git clone https://github.com/DominionAkinrotimi/Predicting_Burnout.git
+   cd Predicting_Burnout
    ```
 2. **Install the required dependencies:**
    ```bash
