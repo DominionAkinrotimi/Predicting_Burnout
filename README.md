@@ -31,8 +31,3 @@ If you wish to run the app locally on your machine, follow these instructions:
    streamlit run app.py
    ```
 4. **Access the app:** Open your browser and navigate to `http://localhost:8501`.
-
-## UI Design Guidelines Followed
-- **Color Theory Applied**: Used a muted, professional color palette (Corporate Blues & Soft Neutrals).
-- **No Side Outlines**: The UI strictly avoids sidebars or side-bordered layouts, using a top-down single-page columnar flow instead.
-- **Subtle Analytics Theme**: The design does not rely on cliché AI tropes, presenting a clean HR-analytics dashboard.
