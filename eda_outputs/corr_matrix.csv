@@ -1,0 +1,5 @@
+Designation,Resource Allocation,Mental Fatigue Score,Burn Rate
+1.0,0.88,0.69,0.74
+0.88,1.0,0.8,0.86
+0.69,0.8,1.0,0.94
+0.74,0.86,0.94,1.0
